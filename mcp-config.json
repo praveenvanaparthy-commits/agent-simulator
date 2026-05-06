@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "name": "generate_test_cases",
+      "description": "Generate test cases from Jira",
+      "endpoint": "http://127.0.0.1:9001/tool/generate_test_cases",
+      "method": "POST"
+    }
+  ]
+}

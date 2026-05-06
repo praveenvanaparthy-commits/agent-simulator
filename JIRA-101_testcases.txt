@@ -1,0 +1,20 @@
+Test Case 1
+Title: Validate functionality for: Story for JIRA-101
+Steps:
+ - Open the application related to: Story for JIRA-101
+ - Navigate to the relevant module
+ - Perform the required action
+Expected Result: Functionality should work as expected
+
+----------------------------------------
+
+Test Case 2
+Title: Validate description requirements
+Steps:
+ - Read the description: Fetched from MCP (later real)
+ - Identify key conditions
+ - Verify system behavior
+Expected Result: System should meet described requirements
+
+----------------------------------------
+

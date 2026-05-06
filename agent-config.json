@@ -1,0 +1,18 @@
+{
+  "name": "tc-generator-agent",
+  "tools": [
+    {
+      "name": "generate_test_cases",
+      "description": "Generate test cases from Jira story",
+      "endpoint": "http://localhost:8000/generate",
+      "method": "GET",
+      "params": [
+        {
+          "name": "jira_id",
+          "type": "string",
+          "description": "Jira ticket ID"
+        }
+      ]
+    }
+  ]
+}
